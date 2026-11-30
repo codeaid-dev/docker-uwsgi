@@ -27,7 +27,7 @@ def xss():
                 </head>
                 <body>
                 <form method="POST">
-                <p>名前：<input type="test" name="name"></p>
+                <p>名前：<input type="text" name="name"></p>
                 <button type="submit">表示</button>
                 </body>
             </html>'''
