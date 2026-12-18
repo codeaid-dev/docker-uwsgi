@@ -1,5 +1,4 @@
 import mysql.connector
-from mysql.connector import errorcode
 from contextlib import closing
 try:
     with closing(mysql.connector.connect(user='root', password='password',

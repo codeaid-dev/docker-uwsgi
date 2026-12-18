@@ -1,10 +1,8 @@
 import mysql.connector
-from mysql.connector import errorcode
 from contextlib import closing
 try:
     with closing(mysql.connector.connect(user='root', password='password',
                                 host='mysql', database='sampledb')) as cnx:
-        #cur = cnx.cursor(prepared=True)
         cur = cnx.cursor()
         print('接続成功')
         cur.execute('''CREATE TABLE IF NOT EXISTS users (

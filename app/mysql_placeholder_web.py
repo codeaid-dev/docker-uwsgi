@@ -1,7 +1,6 @@
 from flask import Flask, render_template
 import datetime
 import mysql.connector
-from mysql.connector import errorcode
 import logging
 from contextlib import closing
 app = Flask(__name__)

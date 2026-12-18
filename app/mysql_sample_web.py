@@ -1,7 +1,6 @@
 from flask import Flask, render_template
 import datetime
 import mysql.connector
-from mysql.connector import errorcode
 import logging
 from contextlib import closing
 app = Flask(__name__)
@@ -26,7 +25,7 @@ def sample():
         res = ''
         with closing(mysql.connector.connect(user='root', password='password',
                                 host='mysql', database='sampledb')) as cnx:
-            cur = cnx.cursor(prepared=True)
+            cur = cnx.cursor()
             res += '接続成功<br>'
             cur.execute('''CREATE TABLE IF NOT EXISTS users (
                         id INTEGER PRIMARY KEY,
